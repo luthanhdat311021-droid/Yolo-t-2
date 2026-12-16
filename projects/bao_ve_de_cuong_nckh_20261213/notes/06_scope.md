@@ -1,0 +1,1 @@
+Phạm vi được khoanh gọn: đối tượng là ba hành vi bất thường và hành vi bình thường; dữ liệu gồm bộ công khai và video tự quay tại hai đến ba khu vực trong trường, được đơn vị quản lý đồng ý; thiết bị là camera và một máy GPU. Hệ thống cảnh báo hoàn chỉnh, nhận dạng danh tính và các hành vi khác nằm ngoài phạm vi, là hướng phát triển sau.

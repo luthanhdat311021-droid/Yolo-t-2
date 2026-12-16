@@ -1,0 +1,1 @@
+Đây là kiến trúc đề xuất. Video đi qua tầng một để phát hiện, theo vết người và trích 17 điểm khớp; tầng hai dùng Skeleton GCN cùng Mamba để nhận diện hành vi; tầng ba là hệ luật giải thích. Kết luận cuối dự kiến là điểm rủi ro R của t, tổ hợp có trọng số giữa xác suất của mô hình và của hệ luật; bất thường khi R vượt ngưỡng trong nhiều khung hình liên tiếp.

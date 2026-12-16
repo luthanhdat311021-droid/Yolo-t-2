@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giám sát hành vi bất thường</title>
+<style>
+  :root { --bg:#f4f5f7; --card:#fff; --text:#1c1f24; --muted:#6b7280; --line:#e3e5e8;
+          --ok:#2f9e44; --warn:#e8a200; --bad:#d63939; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161a; --card:#1d2026; --text:#e8eaed; --muted:#9aa0a6; --line:#2c3038; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); background:var(--card); }
+  header h1 { margin:0; font-size:18px; }
+  header p { margin:2px 0 0; color:var(--muted); font-size:13px; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:16px; padding:16px; max-width:1500px; margin:auto; }
+  @media (max-width:900px){ main { grid-template-columns:1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .card h2 { font-size:14px; margin:0 0 10px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  .video { background:#000; border-radius:8px; aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .video img { max-width:100%; max-height:100%; }
+  .video span { color:#888; font-size:14px; }
+  form { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; }
+  input[type=text] { flex:1; min-width:160px; padding:8px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--text); }
+  button { padding:8px 14px; border:0; border-radius:6px; background:var(--accent); color:#fff; font-weight:600; cursor:pointer; }
+  button.sec { background:var(--muted); }
+  label { font-size:13px; color:var(--muted); }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:12px; }
+  .stat { background:var(--bg); border-radius:8px; padding:8px; }
+  .stat b { display:block; font-size:18px; }
+  .stat small { color:var(--muted); font-size:12px; }
+  .legend { display:flex; gap:14px; font-size:13px; margin-top:10px; color:var(--muted); }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:4px; vertical-align:middle; }
+  #events { max-height:70vh; overflow:auto; display:flex; flex-direction:column; gap:8px; }
+  .ev { border-left:4px solid var(--warn); background:var(--bg); border-radius:6px; padding:8px 10px; font-size:13px; }
+  .ev.bad { border-color:var(--bad); }
+  .ev .top { display:flex; justify-content:space-between; font-weight:600; }
+  .ev .meta { color:var(--muted); font-size:12px; margin:2px 0 4px; }
+  .ev ul { margin:0; padding-left:18px; }
+  .empty { color:var(--muted); font-size:13px; }
+  .err { color:var(--bad); font-size:13px; margin-top:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Phát hiện hành vi bất thường — YOLO26-pose → Skeleton GCN + Mamba → XAI</h1>
+  <p id="info">Đang tải…</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Camera / Video</h2>
+    <div class="video" id="vbox"><span>Chưa có nguồn. Bấm Bắt đầu để mở webcam, hoặc tải video lên / nhập rtsp://…</span></div>
+    <form id="f">
+      <input type="file" name="file" accept="video/*">
+      <input type="text" name="source" placeholder="để trống = webcam / nguồn gần nhất, hoặc rtsp://...">
+      <label><input type="checkbox" name="skeleton_only" value="true"> Chỉ khung xương (ẩn danh)</label>
+      <button type="submit">Bắt đầu</button>
+      <button type="button" class="sec" id="stop">Dừng</button>
+    </form>
+    <div class="err" id="err"></div>
+    <div class="stats">
+      <div class="stat"><b id="s-run">—</b><small>Trạng thái</small></div>
+      <div class="stat"><b id="s-frame">0</b><small>Khung</small></div>
+      <div class="stat"><b id="s-fps">0</b><small>Khung/giây</small></div>
+      <div class="stat"><b id="s-people">0</b><small>Số người</small></div>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--ok)"></i>Bình thường</span>
+      <span><i class="dot" style="background:var(--warn)"></i>Nghi ngờ</span>
+      <span><i class="dot" style="background:var(--bad)"></i>Bất thường</span>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Sự kiện &amp; giải thích (XAI)</h2>
+    <div id="events"><div class="empty">Chưa có sự kiện.</div></div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function showStream() {
+  $("vbox").innerHTML = '<img src="/stream?t=' + Date.now() + '" alt="luồng video">';
+}
+$("f").onsubmit = async e => {
+  e.preventDefault(); $("err").textContent = "";
+  const r = await fetch("/start", { method: "POST", body: new FormData(e.target) });
+  if (!r.ok) { $("err").textContent = (await r.json()).loi || "Lỗi"; return; }
+  showStream();
+};
+$("stop").onclick = () => fetch("/stop", { method: "POST" });
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+async function poll() {
+  try {
+    const d = await (await fetch("/state")).json();
+    const s = d.status, i = d.info;
+    $("info").textContent = `Mô hình: ${i.mo_hinh} · R = ${i.alpha}·P_DL + ${i.beta}·P_XAI · ngưỡng Nghi ngờ/Bất thường: ${i.nguong.map(v => v.toFixed(2)).join(" / ")} · ${i.thiet_bi.toUpperCase()}`;
+    $("s-run").textContent = s.dang_chay ? "Đang chạy" : "Dừng";
+    $("s-frame").textContent = s.khung; $("s-fps").textContent = s.fps; $("s-people").textContent = s.so_nguoi;
+    if (s.loi) $("err").textContent = "Lỗi nguồn: " + s.loi;
+    if (s.dang_chay && !$("vbox").querySelector("img")) { showStream(); $("err").textContent = ""; }
+    if (s.dang_chay && s.nguon && !$("f").source.value) $("f").source.placeholder = "Đang chạy: " + s.nguon;
+    $("events").innerHTML = d.events.length ? d.events.map(ev => `
+      <div class="ev ${ev.muc === "Bất thường" ? "bad" : ""}">
+        <div class="top"><span>${esc(ev.muc)}: ${esc(ev.hanh_vi)}</span><span>ID ${ev.id}</span></div>
+        <div class="meta">${ev.gio} · khung ${ev.khung} · R=${ev.R} (DL ${ev.P_DL}, luật ${ev.P_XAI})</div>
+        <ul>${ev.ly_do.map(l => "<li>" + esc(l) + "</li>").join("")}</ul>
+      </div>`).join("") : '<div class="empty">Chưa có sự kiện.</div>';
+  } catch (e) {}
+  setTimeout(poll, 1000);
+}
+poll();
+</script>
+</body>
+</html>

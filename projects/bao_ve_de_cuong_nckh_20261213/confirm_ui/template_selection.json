@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "phase": "template",
+  "status": "confirmed",
+  "mode": "free_design",
+  "selections": [],
+  "options_sha256": "a25bb65adb4fa2c05c370d952f1f5c766c26e725dd9f8b6e8f565857c4b2acdf",
+  "selection_sha256": "a1da8e3634555b8259b13560b56ed5b2e63bd5ead0c278fe8bcb0b7afe722ebd",
+  "confirmed_at": "2026-12-13T11:25:44",
+  "root_snapshots": []
+}

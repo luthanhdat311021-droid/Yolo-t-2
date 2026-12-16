@@ -1,0 +1,1 @@
+Lộ trình kéo dài sáu tháng: tháng 9 khảo sát; tháng 10 và 11 xây dựng dữ liệu và tầng một; tháng 12 huấn luyện mô hình và hệ luật; tháng 1 tối ưu và ablation; tháng 2 đánh giá tại trường; và tháng 3 năm 2027 viết báo cáo tổng kết, trình bày video minh họa kết quả và nghiệm thu. Kết quả và số liệu cụ thể sẽ được báo cáo tại buổi demo.

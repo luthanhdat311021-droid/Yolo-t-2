@@ -1,0 +1,1 @@
+{ "version": "0.0.1", "configurations": [ { "name": "demo", "runtimeExecutable": "SkeletonGCN_Mamba/.venv/Scripts/python.exe", "runtimeArgs": ["-X","utf8","AnomalyGCN_Mamba_v2/demo_app.py","--ckpt","AnomalyGCN_Mamba_v2/ckpt/pretrain.pt","--calib","AnomalyGCN_Mamba_v2/ckpt/xai_calibration_real.json","--pose","AnomalyGCN_Mamba_v2/yolo26n-pose.pt"], "port": 8000 } ] }

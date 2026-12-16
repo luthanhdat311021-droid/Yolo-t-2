@@ -1,0 +1,67 @@
+C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\SkeletonGCN_Mamba\.venv\Lib\site-packages\sklearn\svm\_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+train 235 | val 65 | thiết bị cpu
+
+=== gcn_mamba ===
+  epoch   5 | loss 0.4436 | val acc 1.000 | macro-F1 1.000 | 16.5s
+  epoch  10 | loss 0.4115 | val acc 1.000 | macro-F1 1.000 | 15.2s
+{'model': 'gcn_mamba', 'acc': np.float64(1.0), 'macro_f1': 1.0, 'auc': 1.0, 'params_M': 1.0733, 'GFLOPs': 1.1754, 'ms': 27.082}
+
+=== stgcn ===
+  epoch   5 | loss 0.5385 | val acc 1.000 | macro-F1 1.000 | 9.3s
+  epoch  10 | loss 0.4343 | val acc 1.000 | macro-F1 1.000 | 9.2s
+{'model': 'stgcn', 'acc': np.float64(1.0), 'macro_f1': 1.0, 'auc': 1.0, 'params_M': 1.2621, 'GFLOPs': 1.6928, 'ms': 10.1902}
+
+=== ctrgcn ===
+  epoch   5 | loss 0.5302 | val acc 0.877 | macro-F1 0.873 | 13.1s
+  epoch  10 | loss 0.4483 | val acc 1.000 | macro-F1 1.000 | 13.3s
+{'model': 'ctrgcn', 'acc': np.float64(1.0), 'macro_f1': 1.0, 'auc': 1.0, 'params_M': 0.5738, 'GFLOPs': 0.9454, 'ms': 26.5353}
+
+=== gcn_transformer ===
+  epoch   5 | loss 0.4995 | val acc 1.000 | macro-F1 1.000 | 8.2s
+  epoch  10 | loss 0.4243 | val acc 1.000 | macro-F1 1.000 | 8.1s
+{'model': 'gcn_transformer', 'acc': np.float64(1.0), 'macro_f1': 1.0, 'auc': 1.0, 'params_M': 0.9049, 'GFLOPs': 1.1591, 'ms': 15.5344}
+
+=== gcn_tcn ===
+  epoch   5 | loss 0.4382 | val acc 1.000 | macro-F1 1.000 | 7.9s
+  epoch  10 | loss 0.4061 | val acc 1.000 | macro-F1 1.000 | 8.0s
+{'model': 'gcn_tcn', 'acc': np.float64(1.0), 'macro_f1': 1.0, 'auc': 1.0, 'params_M': 0.9028, 'GFLOPs': 1.1609, 'ms': 16.8653}
+
+# Kết quả so sánh mô hình
+
+Dữ liệu: tổng hợp (chỉ để kiểm tra pipeline) | train 235 / val 65 (chia theo người) | 10 epoch | thiết bị cpu
+
+## 1. Tầng 2 - Skeleton GCN + Mamba và các mô hình cơ sở
+
+| Mô hình | Accuracy | Macro-F1 | ROC-AUC | Tham số (M) | GFLOPs | Độ trễ (ms/mẫu) |
+|---|---|---|---|---|---|---|
+| gcn_mamba | 1.000 | 1.000 | 1.000 | 1.07 | 1.175 | 27.1 |
+| stgcn | 1.000 | 1.000 | 1.000 | 1.26 | 1.693 | 10.2 |
+| ctrgcn | 1.000 | 1.000 | 1.000 | 0.57 | 0.945 | 26.5 |
+| gcn_transformer | 1.000 | 1.000 | 1.000 | 0.90 | 1.159 | 15.5 |
+| gcn_tcn | 1.000 | 1.000 | 1.000 | 0.90 | 1.161 | 16.9 |
+
+`gcn_tcn` = ablation bỏ khối Mamba; `gcn_transformer` = thay Mamba bằng Transformer.
+
+## 2. Tầng 3 - XAI (phát hiện bất thường nhị phân trên tập val)
+
+| Phương pháp | F1 | ROC-AUC |
+|---|---|---|
+| Chỉ DL (gcn_mamba), ngưỡng 0.5 | 1.000 | 1.000 |
+| Chỉ hệ luật XAI | 1.000 | 1.000 |
+| DL + XAI (α=0.5, β=0.5, ngưỡng=0.35) | 1.000 | 1.000 |
+| Random Forest (đặc trưng thủ công) | 1.000 | 1.000 |
+| SVM RBF (đặc trưng thủ công) | 1.000 | 1.000 |
+| XGBoost (đặc trưng thủ công) | 1.000 | 1.000 |
+
+## 3. Ma trận nhầm lẫn (gcn_mamba)
+
+Hàng = thật, cột = dự đoán: binh_thuong, gan_giong_bat_thuong, te_nga, bat_dong_keo_dai, xo_xat
+
+```
+  13    0    0    0    0
+   0   13    0    0    0
+   0    0   10    0    0
+   0    0    0   12    0
+   0    0    0    0   17
+```

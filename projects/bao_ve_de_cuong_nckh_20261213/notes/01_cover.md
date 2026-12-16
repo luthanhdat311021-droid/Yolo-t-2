@@ -1,0 +1,1 @@
+Kính thưa Hội đồng, nhóm em xin trình bày đề cương đề tài "Nghiên cứu ứng dụng trí tuệ nhân tạo trong phát hiện hành vi bất thường", dưới sự hướng dẫn của TS. Huỳnh Nguyễn Thành Luân. Đây là đề cương ở giai đoạn đề xuất: nhóm trình bày ý tưởng, phương pháp và kế hoạch; sản phẩm sẽ được hoàn thiện và demo vào tháng 3 năm 2027.

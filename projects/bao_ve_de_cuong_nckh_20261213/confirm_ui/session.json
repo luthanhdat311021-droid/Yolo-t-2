@@ -1,0 +1,22 @@
+{
+  "phase": "strategist",
+  "status": "waiting_agent",
+  "current_stage": "stage1",
+  "expected_stage": "stage2",
+  "expected_stage_number": 2,
+  "recommendation_stage": null,
+  "recommendation_stage_number": 0,
+  "recommendation_file": "recommendations.stage2.json",
+  "recommendation_version": null,
+  "recommendation_error": null,
+  "result_stage": "stage1",
+  "result_stage_number": 1,
+  "result_version": "0fa42bf54bb1cc7dc966819ffc87a1d4efb9d8365358897d856c2b2f1466ec8a",
+  "server_port": 5050,
+  "event": "poll",
+  "template_selection_version": "c6f02e1ea0d43c5e3555c25ace41f1977453c445b120df07c11e508bebde5623",
+  "template_install_version": null,
+  "template_status": "ready",
+  "template_error": null,
+  "updated_at": "2026-12-13T11:25:45"
+}

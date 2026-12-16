@@ -1,0 +1,1 @@
+Tầng ba giúp mỗi cảnh báo có lý do. Té ngã được nhận biết qua tâm khối hạ nhanh và góc thân tăng; bất động qua tốc độ khớp gần bằng không kéo dài; xô xát qua hai người ở gần và vận tốc tay chân lớn. Khi luật và mô hình thống nhất, hệ thống cảnh báo kèm lý do; khi không thống nhất thì hạ mức để giảm báo động giả.

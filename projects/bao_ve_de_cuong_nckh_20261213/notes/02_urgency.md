@@ -1,0 +1,1 @@
+Camera giám sát hiện có ở khắp nơi, nhưng người trực chỉ duy trì sự tập trung tốt trong khoảng hai mươi phút và thường phải theo dõi hàng chục màn hình. Vì vậy camera chủ yếu được dùng để xem lại sau sự cố. Những hành vi như té ngã, bất động kéo dài hay xô xát cần được phát hiện sớm. Hướng này phù hợp Nghị quyết 57 và phải tuân thủ Luật Bảo vệ dữ liệu cá nhân 2025.

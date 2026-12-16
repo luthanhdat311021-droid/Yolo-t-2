@@ -1,0 +1,36 @@
+{
+  "stage": "stage1",
+  "lang": "vi",
+  "primary_language": "vi-VN",
+  "recommend": {
+    "canvas": "ppt169"
+  },
+  "audience": {
+    "value": "Hội đồng xét duyệt đề cương NCKH sinh viên – Viện Công nghệ số, Trường ĐH Thủ Dầu Một (giảng viên chuyên môn CNTT/AI)"
+  },
+  "communication_intent": {
+    "value": "Trình bày ý tưởng và kế hoạch nghiên cứu ở giai đoạn đề xuất (chưa có kết quả): vì sao cần, làm gì, làm thế nào, khả thi ra sao, để hội đồng góp ý và phê duyệt"
+  },
+  "audience_outcome": {
+    "value": "Hội đồng hiểu rõ bài toán, kiến trúc 3 tầng dự kiến (CV → Skeleton GCN + Mamba → XAI), phương pháp đánh giá và tiến độ; tin rằng đề tài khả thi trong 6 tháng và phê duyệt đề cương"
+  },
+  "core_message": {
+    "value": "Đây là đề xuất nghiên cứu: kết hợp Skeleton GCN + Mamba với hệ luật XAI để phát hiện hành vi bất thường nhẹ, chính xác, giải thích được và bảo vệ riêng tư; sản phẩm sẽ được demo vào tháng 3/2027"
+  },
+  "delivery_context": {
+    "value": "Thuyết trình trực tiếp trước hội đồng khoảng 10–15 phút, 13 slide, có người nói; tránh trình bày như đã có kết quả"
+  },
+  "artifact_afterlife": {
+    "value": "Lưu kèm hồ sơ đề cương; làm nền cho slide nghiệm thu và demo tháng 3/2027"
+  },
+  "content_divergence": {
+    "value": "Mọi sản phẩm, kết quả, số liệu đều ghi là 'dự kiến'; không dùng ảnh minh họa giống hệ thống đã chạy thật; giữ tông màu sáng, logo trường, ảnh nhóm 1 nữ 3 nam"
+  },
+  "template_options": {
+    "schema_version": 1,
+    "phase": "template",
+    "lang": "vi",
+    "explicit_workspace_roots": [],
+    "default_mode": "free_design"
+  }
+}

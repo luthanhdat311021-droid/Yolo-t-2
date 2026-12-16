@@ -1,0 +1,1 @@
+Các giải pháp hiện có còn năm hạn chế chính: trừ nền dễ báo động giả; học sâu trên video RGB tốn tài nguyên; nhiều hệ thống chỉ biết có người; kết quả chỉ là nhãn nhị phân; và việc lưu video thô gây rủi ro riêng tư. Nhóm đề xuất biểu diễn con người bằng khung xương 17 điểm khớp, vừa gọn nhẹ vừa giảm thông tin nhận dạng.

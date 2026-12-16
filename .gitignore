@@ -1,0 +1,17 @@
+# Thư viện Python (vài GB, có file > 100 MB GitHub không nhận) - cài lại theo README
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Dữ liệu có người thật: video tự quay, khung xương, video tải lên demo (quyền riêng tư theo đề cương)
+**/data/
+**/uploads/
+**/results/*_events.csv
+*.mp4
+*.avi
+
+# File tạm của Office / hệ điều hành
+~$*
+Thumbs.db
+desktop.ini

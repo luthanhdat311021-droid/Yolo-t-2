@@ -1,0 +1,38 @@
+[11:23:48] [INFO] confirm_ui: running at http://127.0.0.1:5050
+[11:23:48] [INFO] confirm_ui: project: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+[11:23:48] [INFO] confirm_ui: idle timeout: 900s (0 = disabled)
+ * Serving Flask app 'server'
+ * Debug mode: off
+[11:23:48] [INFO] confirm_ui: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5050
+[11:23:48] [INFO] confirm_ui: [33mPress CTRL+C to quit[0m
+[11:23:49] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:49] "GET /api/health HTTP/1.1" 200 -
+[11:23:50] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:50] "GET / HTTP/1.1" 200 -
+[11:23:50] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:50] "GET /static/style.css HTTP/1.1" 200 -
+[11:23:50] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:50] "GET /static/app.js HTTP/1.1" 200 -
+[11:23:50] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:50] "GET /favicon.ico HTTP/1.1" 404 -
+[11:23:51] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:51] "GET /api/session HTTP/1.1" 200 -
+[11:23:51] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:51] "GET /api/catalogs HTTP/1.1" 200 -
+[11:23:51] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:51] "GET /api/ai-image-comparison HTTP/1.1" 200 -
+[11:23:51] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:51] "GET /api/icon-previews HTTP/1.1" 200 -
+[11:23:51] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:51] "GET /api/recommendations HTTP/1.1" 200 -
+[11:23:53] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:23:53] "GET /api/health HTTP/1.1" 200 -
+[11:25:44] [INFO] confirm_ui: stage1 confirmation written to C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\confirm_ui\result.json
+[11:25:44] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:44] "POST /api/confirm HTTP/1.1" 200 -
+[11:25:45] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:45] "GET /api/session HTTP/1.1" 200 -
+[11:25:46] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:46] "GET /api/session HTTP/1.1" 200 -
+[11:25:47] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:47] "GET /api/session HTTP/1.1" 200 -
+[11:25:48] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:48] "GET /api/session HTTP/1.1" 200 -
+[11:25:50] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:50] "GET /api/session HTTP/1.1" 200 -
+[11:25:51] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:51] "GET /api/session HTTP/1.1" 200 -
+[11:25:53] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:53] "GET /api/session HTTP/1.1" 200 -
+[11:25:54] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:54] "GET /api/session HTTP/1.1" 200 -
+[11:25:56] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:56] "GET /api/session HTTP/1.1" 200 -
+[11:25:58] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:25:58] "GET /api/session HTTP/1.1" 200 -
+[11:26:00] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:26:00] "GET /api/session HTTP/1.1" 200 -
+[11:26:02] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:26:02] "GET /api/session HTTP/1.1" 200 -
+[11:26:03] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:26:03] "GET /api/session HTTP/1.1" 200 -
+[11:26:04] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:26:04] "GET /api/session HTTP/1.1" 200 -
+[11:26:06] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:26:06] "GET /api/session HTTP/1.1" 200 -
+[11:26:06] [INFO] confirm_ui: 127.0.0.1 - - [13/Dec/2026 11:26:06] "POST /api/shutdown HTTP/1.1" 200 -
+[11:26:07] [INFO] confirm_ui: shutting down (step4-cleanup)

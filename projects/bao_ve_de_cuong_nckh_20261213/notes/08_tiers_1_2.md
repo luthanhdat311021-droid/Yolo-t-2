@@ -1,0 +1,1 @@
+Tầng một gồm năm bước: đọc khung hình, phát hiện người bằng YOLO26, gán ID bằng ByteTrack, trích khung xương, rồi chuẩn hóa và lọc Kalman. Đầu ra là chuỗi khung xương đưa vào tầng hai. Ở tầng hai, GCN học quan hệ không gian giữa các khớp, Mamba học phụ thuộc thời gian dài hạn. Nhóm sẽ so sánh với ST-GCN, CTR-GCN, Transformer và huấn luyện theo hướng pre-train rồi fine-tune.

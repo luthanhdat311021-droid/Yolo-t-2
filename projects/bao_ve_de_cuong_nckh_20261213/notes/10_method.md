@@ -1,0 +1,1 @@
+Đề tài theo phương pháp nghiên cứu khoa học thiết kế, so sánh mô hình và thí nghiệm ablation. Các độ đo dự kiến gồm Precision, Recall, F1, ROC-AUC, số tham số, FLOPs và FPS; dữ liệu chia theo người để tránh đánh giá lạc quan. Sáu thách thức kỹ thuật, từ che khuất, mất cân bằng dữ liệu đến quyền riêng tư, đều đã có hướng xử lý tương ứng.

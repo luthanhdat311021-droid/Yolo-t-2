@@ -1,0 +1,1 @@
+Sản phẩm dự kiến gồm thuật toán và kết quả so sánh, bộ dữ liệu khung xương, mô hình cùng hệ luật và mã nguồn, báo cáo và video demo. Ứng dụng tiềm năng ở trường học, bệnh viện, nhà dưỡng lão. Kinh phí đề xuất 4.990.000 đồng. Nhóm kính mong Hội đồng góp ý để hoàn thiện đề cương. Xin chân thành cảm ơn.

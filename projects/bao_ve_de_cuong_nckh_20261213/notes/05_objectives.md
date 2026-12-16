@@ -1,0 +1,1 @@
+Mục tiêu tổng quát là đề xuất và đánh giá một thuật toán ba tầng, trọng tâm là Skeleton GCN kết hợp Mamba, có khả năng giải thích. Cụ thể, nhóm sẽ xây dựng dữ liệu bốn lớp, hoàn thiện tầng thị giác máy tính, mô hình học sâu, hệ luật giải thích và đánh giá bằng các độ đo cùng thí nghiệm ablation.

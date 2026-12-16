@@ -1,0 +1,236 @@
+
+=== 2026-12-13T04:23:23.408Z NOTE id=d9d0e9534f39 ===
+Project initialized: profile=default; path=C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+
+=== 2026-12-13T04:23:27.122Z PYTHON run=919abfe9feb6 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/project_manager.py", "import-sources", "projects/bao_ve_de_cuong_nckh_20261213", "De_cuong_NCKH_sua_theo_gop_y_thay.docx", "De_cuong_NCKH_sua_theo_gop_y_thay.md"]
+stdout:
+  [OK] Imported sources into: projects/bao_ve_de_cuong_nckh_20261213
+=== 2026-12-13T04:23:28.697Z END run=919abfe9feb6 elapsed_ms=1577 output_lines=11 retained=1 omitted=10 ===
+
+=== 2026-12-13T04:23:41.845Z PYTHON run=0986f5f90ee5 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "--daemon"]
+stderr:
+  [11:23:42] [ERROR] confirm_ui: invalid Stage 1 recommendations: [Errno 2] No such file or directory: 'C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\confirm_ui\\recommendations.stage1.json'
+=== 2026-12-13T04:23:42.256Z END run=0986f5f90ee5 elapsed_ms=407 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-13T04:23:46.623Z PYTHON run=65b53aa1cf27 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "--daemon"]
+stderr:
+  [11:23:47] [WARNING] confirm_ui: Windows Job Object denied process breakaway ([WinError 5] Access is denied); the server was launched inside the caller's Job and will stop when this command exits if the host tears down per-command Jobs. If the server disappears after launch, omit --daemon and run it as a host-managed background task, then verify GET /api/health.
+  [11:23:47] [INFO] confirm_ui: log: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\confirm_ui\server.log
+  [11:23:50] [INFO] confirm_ui: started confirm UI in background: http://127.0.0.1:5050 (pid=34132)
+  [11:23:50] [INFO] confirm_ui: browser launch request accepted by OS: http://127.0.0.1:5050
+=== 2026-12-13T04:23:50.399Z END run=65b53aa1cf27 elapsed_ms=3781 output_lines=4 retained=4 omitted=0 ===
+
+=== 2026-12-13T04:26:06.793Z PYTHON run=593c72bb6422 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "--shutdown"]
+stderr:
+  [11:26:07] [INFO] confirm_ui: confirm server stopped (pid=34132)
+=== 2026-12-13T04:26:07.582Z END run=593c72bb6422 elapsed_ms=796 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-13T04:27:13.156Z PYTHON run=721a443e0126 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/icon_sync.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "tabler-outline/alert-triangle", "tabler-outline/eye", "tabler-outline/camera", "tabler-outline/shield-lock", "tabler-outline/brain", "tabler-outline/clock", "tabler-outline/users", "tabler-outline/target", "tabler-outline/database", "tabler-outline/chart-bar", "tabler-outline/bulb", "tabler-outline/list-check", "tabler-outline/calendar", "tabler-outline/presentation", "tabler-outline/school", "tabler-outline/building-hospital", "tabler-outline/scale", "tabler-outline/route"]
+stderr:
+  [OK] 18 icon(s) in C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\icons:
+       + tabler-outline/alert-triangle
+       + tabler-outline/eye
+       + tabler-outline/camera
+       + tabler-outline/shield-lock
+       + tabler-outline/brain
+       + tabler-outline/clock
+       + tabler-outline/users
+       + tabler-outline/target
+stderr-tail:
+       + tabler-outline/school
+       + tabler-outline/building-hospital
+       + tabler-outline/scale
+       + tabler-outline/route
+=== 2026-12-13T04:27:13.355Z END run=721a443e0126 elapsed_ms=186 output_lines=19 retained=13 omitted=6 ===
+
+=== 2026-12-13T04:27:13.643Z PYTHON run=3bf470fe4fb0 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/analyze_images.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213/images"]
+stdout:
+  [REPORT] Image analysis CSV: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\analysis\image_analysis.csv
+=== 2026-12-13T04:27:13.786Z END run=3bf470fe4fb0 elapsed_ms=141 output_lines=19 retained=1 omitted=18 ===
+
+=== 2026-12-13T04:28:19.573Z PYTHON run=20ff7fb8a9cd ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/project_manager.py", "validate", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-12-13T04:28:21.250Z END run=20ff7fb8a9cd elapsed_ms=1688 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-12-13T04:30:15.124Z PYTHON run=c058a28cef5d ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Be Vietnam Pro): 'Be Vietnam Pro', Arial, sans-serif
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="cover-team"> x=88.0, y=604.0..628.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 02_urgency.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 40 (3 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Be Vietnam Pro): 'Be Vietnam Pro', Arial, sans-serif
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="need"> x=144.0, y=586.0..620.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 03_limitations.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 04_gaps.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=64, y=96; text='Mamba trên khung xươ…') exceeds <g id="title"> data-pptx-bounds on the horizontal axis: content (64.0, 67.1)-(1119.2, 107.9), container (64.0, 36.0)-(1044.0, 120.0), overflow horizontal 7.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.4 px per mixed char at 34px incl. headroom; ≈41 chars fit in 980 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Be Vietnam Pro): 'Be Vietnam Pro', Arial, sans-serif
+  [WARN] 05_objectives.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+  [ERROR] 12_timeline.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <g id="axis"> data-pptx-bounds overlaps <g id="ms-1"> data-pptx-bounds by 180.0px x 20.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="axis"> data-pptx-bounds overlaps <g id="ms-2"> data-pptx-bounds by 180.0px x 20.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="axis"> data-pptx-bounds overlaps <g id="ms-3"> data-pptx-bounds by 180.0px x 20.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="axis"> data-pptx-bounds overlaps <g id="ms-4"> data-pptx-bounds by 180.0px x 20.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="axis"> data-pptx-bounds overlaps <g id="ms-5"> data-pptx-bounds by 180.0px x 20.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="axis"> data-pptx-bounds overlaps <g id="ms-6"> data-pptx-bounds by 180.0px x 20.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="ms-1"> data-pptx-bounds overlaps <g id="plan-note"> data-pptx-bounds by 180.0px x 60.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="ms-2"> data-pptx-bounds overlaps <g id="plan-note"> data-pptx-bounds by 180.0px x 60.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="ms-3"> data-pptx-bounds overlaps <g id="plan-note"> data-pptx-bounds by 180.0px x 60.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="ms-4"> data-pptx-bounds overlaps <g id="plan-note"> data-pptx-bounds by 180.0px x 60.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="ms-5"> data-pptx-bounds overlaps <g id="plan-note"> data-pptx-bounds by 180.0px x 60.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="ms-6"> data-pptx-bounds overlaps <g id="plan-note"> data-pptx-bounds by 180.0px x 60.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Be Vietnam Pro): 'Be Vietnam Pro', Arial, sans-serif
+  [WARN] 13_closing.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 10 (76%)
+    [ERROR] With errors: 3 (23%)
+  Provenance categories:
+    blocking: 14         hard findings; gate also requires exit 0
+    introduced: 27       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 230 | images: 13 | icons: 27
+    Geometry: SVG elements 223 | native presets 0 | page-frame elements 39 | marker uses 5
+  [REPORT] JSON quality report exported: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\validation\svg_quality_report.json
+=== 2026-12-13T04:30:19.328Z END run=c058a28cef5d elapsed_ms=4218 output_lines=113 retained=50 omitted=63 ===
+
+=== 2026-12-13T04:30:43.760Z PYTHON run=a27edc1af12e ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/project_manager.py", "validate", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [OK] Project structure is complete.
+=== 2026-12-13T04:30:45.366Z END run=a27edc1af12e elapsed_ms=1608 output_lines=3 retained=1 omitted=2 ===
+
+=== 2026-12-13T04:30:45.905Z PYTHON run=bcb11124d2d1 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="cover-team"> x=88.0, y=604.0..628.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 02_urgency.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 13 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 14       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 230 | images: 13 | icons: 27
+    Geometry: SVG elements 228 | native presets 0 | page-frame elements 39 | marker uses 5
+  [REPORT] JSON quality report exported: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\validation\svg_quality_report.json
+=== 2026-12-13T04:30:49.293Z END run=bcb11124d2d1 elapsed_ms=3391 output_lines=82 retained=18 omitted=64 ===
+
+=== 2026-12-13T04:31:17.015Z PYTHON run=7b37b911d0b5 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/total_md_split.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-13T04:31:17.048Z END run=7b37b911d0b5 elapsed_ms=45 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-13T04:31:17.374Z PYTHON run=6beadc75e6ec ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [OK] 02_urgency.svg (4 icons)
+  [OK] Done!
+=== 2026-12-13T04:31:19.168Z END run=6beadc75e6ec elapsed_ms=1781 output_lines=20 retained=2 omitted=18 ===
+
+=== 2026-12-13T04:31:19.684Z PYTHON run=3fc80ebd62b3 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [Done] Saved: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\exports\bao_ve_de_cuong_nckh_20261213_113122.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=13 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=14
+    [PPTX] C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\exports\bao_ve_de_cuong_nckh_20261213_113122.pptx
+    [REPORT] C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\validation\bao_ve_de_cuong_nckh_20261213_113122.report.json
+=== 2026-12-13T04:31:25.583Z END run=3fc80ebd62b3 elapsed_ms=5907 output_lines=69 retained=5 omitted=64 ===
+
+=== 2026-12-13T11:24:41.759Z PYTHON run=673a261cc7f5 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="cover-team"> x=88.0, y=604.0..628.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 02_urgency.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 13 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 16       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 241 | images: 13 | icons: 28
+    Geometry: SVG elements 233 | native presets 0 | page-frame elements 39 | marker uses 5
+  [REPORT] JSON quality report exported: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\validation\svg_quality_report.json
+=== 2026-12-13T11:24:47.089Z END run=673a261cc7f5 elapsed_ms=5327 output_lines=84 retained=18 omitted=66 ===
+
+=== 2026-12-13T11:24:50.594Z PYTHON run=e535dd0e4a0e ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/total_md_split.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-13T11:24:50.620Z END run=e535dd0e4a0e elapsed_ms=16 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-13T11:24:50.883Z PYTHON run=96e90ef47b09 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [OK] 02_urgency.svg (4 icons)
+  [OK] Done!
+=== 2026-12-13T11:24:52.655Z END run=96e90ef47b09 elapsed_ms=1765 output_lines=20 retained=2 omitted=18 ===
+
+=== 2026-12-13T11:24:53.126Z PYTHON run=e508410550d3 ===
+cwd: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213
+argv: ["C:\\Users\\lutha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe", "C:/Users/lutha/.claude/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/lutha/OneDrive/Desktop/Yolo đợt 2/projects/bao_ve_de_cuong_nckh_20261213"]
+stdout:
+  [Done] Saved: C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\exports\bao_ve_de_cuong_nckh_20261213_182455.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=13 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=16
+    [PPTX] C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\exports\bao_ve_de_cuong_nckh_20261213_182455.pptx
+    [REPORT] C:\Users\lutha\OneDrive\Desktop\Yolo đợt 2\projects\bao_ve_de_cuong_nckh_20261213\validation\bao_ve_de_cuong_nckh_20261213_182455.report.json
+=== 2026-12-13T11:24:58.619Z END run=e508410550d3 elapsed_ms=5483 output_lines=70 retained=5 omitted=65 ===

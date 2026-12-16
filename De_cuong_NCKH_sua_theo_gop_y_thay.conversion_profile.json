@@ -1,0 +1,34 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "docx",
+  "source": {
+    "path": "De_cuong_NCKH_sua_theo_gop_y_thay.docx",
+    "name": "De_cuong_NCKH_sua_theo_gop_y_thay.docx",
+    "suffix": ".docx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 246496
+  },
+  "outputs": {
+    "markdown": "De_cuong_NCKH_sua_theo_gop_y_thay.md",
+    "asset_dir": "De_cuong_NCKH_sua_theo_gop_y_thay_files",
+    "image_manifest": "De_cuong_NCKH_sua_theo_gop_y_thay_files/image_manifest.json",
+    "image_count": 2
+  },
+  "markdown": {
+    "line_count": 398,
+    "char_count": 30887,
+    "heading_count": 0,
+    "table_count": 5,
+    "image_ref_count": 2,
+    "link_count": 0
+  },
+  "warnings": [
+    "An unrecognised element was ignored: v:fill",
+    "An unrecognised element was ignored: v:stroke",
+    "A v:imagedata element without a relationship ID was ignored",
+    "An unrecognised element was ignored: {urn:schemas-microsoft-com:office:office}lock",
+    "An unrecognised element was ignored: office-word:anchorlock"
+  ]
+}

@@ -1,0 +1,1215 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "9ccacfd808748dc5fb1e0384f0f453fa90dc0cd63a74a798b2cd3ece92f37da5",
+    "file_count": 13,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "3a767a5262bd9e5524eadabc397e60fadabbb3e10d858f1b83dbfa47be737ec4"
+      },
+      {
+        "file": "02_urgency.svg",
+        "sha256": "27d9d41d9516715be76e17dd3d1d441d790db17a27e3930ca1687da1251c69c8"
+      },
+      {
+        "file": "03_limitations.svg",
+        "sha256": "6bb3686c500abeb12db0fcfbeda157debed9b8360caa7920148e1a5ede63630b"
+      },
+      {
+        "file": "04_gaps.svg",
+        "sha256": "cdb432bca90dbe8527d40269b81e013a12367efd98aca9b248d5d5f0bf470a5d"
+      },
+      {
+        "file": "05_objectives.svg",
+        "sha256": "557a312dcf23dd0b7bec326a4388f31f88ef00dbc3b72e758ab9804198b86126"
+      },
+      {
+        "file": "06_scope.svg",
+        "sha256": "643fed30134b7e83fd61252f97e47f366f72108090ae64f4a3cd46a1939ffa75"
+      },
+      {
+        "file": "07_architecture.svg",
+        "sha256": "b7a2447df316da920cff9762d9259a66854dc5d01b980b7944b89024aa1a1977"
+      },
+      {
+        "file": "08_tiers_1_2.svg",
+        "sha256": "99f546fe92d5649985e9bca26e6154c2305c3a07b598f0486b8db906bc538ffb"
+      },
+      {
+        "file": "09_xai.svg",
+        "sha256": "5deef8c663df0eadaf3234d6c91f32040b24abfd1dc4bd807f28a065b51e1a74"
+      },
+      {
+        "file": "10_method.svg",
+        "sha256": "ad2761434ae70cda38e0c0b25dadee4a8fbc8d05b1c84e5b9a5b2ce2445ea65b"
+      },
+      {
+        "file": "11_novelty.svg",
+        "sha256": "aad4d78f3535affb39128abef1045d64d04ca3189c888711e95a36cf5b9e3e7a"
+      },
+      {
+        "file": "12_timeline.svg",
+        "sha256": "7f43b026320c99159902bf549f70b2080a24b82146e3d682fcbac5f54dd85c70"
+      },
+      {
+        "file": "13_closing.svg",
+        "sha256": "4d0ad9a915328a5a547d576d7dab652be6d3b00e5e9a6f9c4ea3534f4f9287f6"
+      }
+    ]
+  },
+  "summary": {
+    "total": 13,
+    "passed": 0,
+    "warnings": 13,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 16,
+      "issues": [
+        {
+          "file": "01_cover.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"cover-team\"> x=88.0, y=604.0..628.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "02_urgency.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "02_urgency.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"need\"> x=144.0, y=586.0..620.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "03_limitations.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "04_gaps.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "05_objectives.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "06_scope.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "07_architecture.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "08_tiers_1_2.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "09_xai.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "10_method.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "10_method.svg",
+          "message": "<text> (x=118, y=360; text='So sánh YOLO26 vs YO…') exceeds <g id=\"method\"> data-pptx-bounds on the horizontal axis: content (118.0, 346.4)-(619.0, 388.0), container (64.0, 146.0)-(612.0, 658.0), overflow horizontal 1.3%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.4 px per mixed char at 16px incl. headroom; ≈48 chars fit in 548 px"
+        },
+        {
+          "file": "11_novelty.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "12_timeline.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "12_timeline.svg",
+          "message": "Detected 6 paragraph-like line run(s) split across sibling <text> elements (<g id=\"ms-1\"> x=80.0, y=528.0..548.0, 2 lines; <g id=\"ms-2\"> x=272.0, y=528.0..548.0, 2 lines; <g id=\"ms-3\"> x=464.0, y=528.0..548.0, 2 lines; +3 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "13_closing.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#E6F4EC": [
+        "01_cover.svg",
+        "02_urgency.svg",
+        "03_limitations.svg",
+        "04_gaps.svg",
+        "05_objectives.svg",
+        "06_scope.svg",
+        "07_architecture.svg",
+        "08_tiers_1_2.svg",
+        "09_xai.svg",
+        "10_method.svg",
+        "11_novelty.svg",
+        "12_timeline.svg",
+        "13_closing.svg"
+      ],
+      "#E7F3FB": [
+        "01_cover.svg",
+        "02_urgency.svg",
+        "03_limitations.svg",
+        "04_gaps.svg",
+        "05_objectives.svg",
+        "06_scope.svg",
+        "07_architecture.svg",
+        "08_tiers_1_2.svg",
+        "09_xai.svg",
+        "10_method.svg",
+        "11_novelty.svg",
+        "12_timeline.svg",
+        "13_closing.svg"
+      ],
+      "#EAF2FA": [
+        "01_cover.svg"
+      ],
+      "#FBF3DF": [
+        "04_gaps.svg",
+        "07_architecture.svg"
+      ],
+      "#FCEDE6": [
+        "02_urgency.svg",
+        "03_limitations.svg",
+        "05_objectives.svg",
+        "07_architecture.svg",
+        "08_tiers_1_2.svg",
+        "09_xai.svg",
+        "11_novelty.svg",
+        "12_timeline.svg"
+      ],
+      "#FFFFFF": [
+        "01_cover.svg",
+        "02_urgency.svg",
+        "03_limitations.svg",
+        "04_gaps.svg",
+        "05_objectives.svg",
+        "06_scope.svg",
+        "07_architecture.svg",
+        "08_tiers_1_2.svg",
+        "09_xai.svg",
+        "10_method.svg",
+        "11_novelty.svg",
+        "12_timeline.svg",
+        "13_closing.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {
+      "28": [
+        "13_closing.svg"
+      ],
+      "30": [
+        "07_architecture.svg"
+      ],
+      "44": [
+        "01_cover.svg"
+      ]
+    }
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 13,
+    "totals": {
+      "text_elements": 241,
+      "image_placements": 13,
+      "icons": 28,
+      "svg_geometry_elements": 233,
+      "preset_shapes": 0,
+      "page_frame_elements": 39,
+      "marker_uses": 5,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 13,
+      "icons": 8,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 5,
+    "geometry_elements": {
+      "circle": 86,
+      "ellipse": 0,
+      "line": 40,
+      "path": 5,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 102
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.0091,
+      0.034
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"cover-team\"> x=88.0, y=604.0..628.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 8,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.034
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 18,
+              "ellipse": 0,
+              "line": 13,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 8,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#EAF2FA",
+            "#FFFFFF"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "44": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "3a767a5262bd9e5524eadabc397e60fadabbb3e10d858f1b83dbfa47be737ec4"
+    },
+    {
+      "file": "02_urgency.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\02_urgency.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"need\"> x=144.0, y=586.0..620.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "27d9d41d9516715be76e17dd3d1d441d790db17a27e3930ca1687da1251c69c8"
+    },
+    {
+      "file": "03_limitations.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\03_limitations.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 20,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 22,
+              "ellipse": 0,
+              "line": 13,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "6bb3686c500abeb12db0fcfbeda157debed9b8360caa7920148e1a5ede63630b"
+    },
+    {
+      "file": "04_gaps.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\04_gaps.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 15,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 7,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 12,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FBF3DF",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "cdb432bca90dbe8527d40269b81e013a12367efd98aca9b248d5d5f0bf470a5d"
+    },
+    {
+      "file": "05_objectives.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\05_objectives.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 6,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 24,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "557a312dcf23dd0b7bec326a4388f31f88ef00dbc3b72e758ab9804198b86126"
+    },
+    {
+      "file": "06_scope.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\06_scope.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 15,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 10,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "643fed30134b7e83fd61252f97e47f366f72108090ae64f4a3cd46a1939ffa75"
+    },
+    {
+      "file": "07_architecture.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\07_architecture.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 5,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 4
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 4
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FBF3DF",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "30": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "b7a2447df316da920cff9762d9259a66854dc5d01b980b7944b89024aa1a1977"
+    },
+    {
+      "file": "08_tiers_1_2.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\08_tiers_1_2.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 24,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 7,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 1
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 24,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "99f546fe92d5649985e9bca26e6154c2305c3a07b598f0486b8db906bc538ffb"
+    },
+    {
+      "file": "09_xai.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\09_xai.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 5,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "5deef8c663df0eadaf3234d6c91f32040b24abfd1dc4bd807f28a065b51e1a74"
+    },
+    {
+      "file": "10_method.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\10_method.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "<text> (x=118, y=360; text='So sánh YOLO26 vs YO…') exceeds <g id=\"method\"> data-pptx-bounds on the horizontal axis: content (118.0, 346.4)-(619.0, 388.0), container (64.0, 146.0)-(612.0, 658.0), overflow horizontal 1.3%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.4 px per mixed char at 16px incl. headroom; ≈48 chars fit in 548 px"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 15,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "ad2761434ae70cda38e0c0b25dadee4a8fbc8d05b1c84e5b9a5b2ce2445ea65b"
+    },
+    {
+      "file": "11_novelty.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\11_novelty.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 33,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 5,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 33,
+        "tspan_elements": 10,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "aad4d78f3535affb39128abef1045d64d04ca3189c888711e95a36cf5b9e3e7a"
+    },
+    {
+      "file": "12_timeline.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\12_timeline.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 6 paragraph-like line run(s) split across sibling <text> elements (<g id=\"ms-1\"> x=80.0, y=528.0..548.0, 2 lines; <g id=\"ms-2\"> x=272.0, y=528.0..548.0, 2 lines; <g id=\"ms-3\"> x=464.0, y=528.0..548.0, 2 lines; +3 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 29,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 8,
+              "ellipse": 0,
+              "line": 6,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 29,
+        "tspan_elements": 24,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FCEDE6",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "7f43b026320c99159902bf549f70b2080a24b82146e3d682fcbac5f54dd85c70"
+    },
+    {
+      "file": "13_closing.svg",
+      "path": "C:\\Users\\lutha\\OneDrive\\Desktop\\Yolo đợt 2\\projects\\bao_ve_de_cuong_nckh_20261213\\svg_output\\13_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#6B7A80'; footer:font-size None -> '13'; text[11]:fill '#6B7A80' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 1,
+            "files": [
+              "tdmu_logo.png"
+            ],
+            "max_frame_share": 0.0091
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial, sans-serif"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 8,
+        "contextual_values": {
+          "colors": [
+            "#E6F4EC",
+            "#E7F3FB",
+            "#FFFFFF"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "28": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "4d0ad9a915328a5a547d576d7dab652be6d3b00e5e9a6f9c4ea3534f4f9287f6"
+    }
+  ]
+}

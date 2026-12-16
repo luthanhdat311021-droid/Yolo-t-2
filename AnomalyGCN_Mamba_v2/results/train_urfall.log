@@ -1,0 +1,244 @@
+adl-01 -> 7 mẫu
+adl-02 -> 11 mẫu
+adl-03 -> 11 mẫu
+adl-04 -> 7 mẫu
+adl-05 -> 11 mẫu
+adl-06 -> 17 mẫu
+adl-07 -> 11 mẫu
+adl-08 -> 11 mẫu
+adl-09 -> 7 mẫu
+adl-10 -> 21 mẫu
+adl-11 -> 21 mẫu
+adl-12 -> 20 mẫu
+adl-13 -> 22 mẫu
+adl-14 -> 18 mẫu
+adl-15 -> 23 mẫu
+adl-16 -> 18 mẫu
+adl-17 -> 17 mẫu
+adl-18 -> 22 mẫu
+adl-19 -> 20 mẫu
+adl-20 -> 22 mẫu
+adl-21 -> 18 mẫu
+adl-22 -> 12 mẫu
+adl-23 -> 10 mẫu
+adl-24 -> 1 mẫu
+adl-25 -> 2 mẫu
+adl-26 -> 1 mẫu
+adl-27 -> 1 mẫu
+adl-28 -> 1 mẫu
+adl-29 -> 4 mẫu
+adl-30 -> 25 mẫu
+adl-31 -> 11 mẫu
+adl-32 -> 10 mẫu
+adl-33 -> 10 mẫu
+adl-34 -> 10 mẫu
+adl-35 -> 12 mẫu
+adl-36 -> 25 mẫu
+adl-37 -> 28 mẫu
+adl-38 -> 19 mẫu
+adl-39 -> 18 mẫu
+adl-40 -> 27 mẫu
+fall-01 -> 7 mẫu
+fall-02 -> 2 mẫu
+fall-03 -> 13 mẫu
+fall-04 -> 1 mẫu
+fall-05 -> 6 mẫu
+fall-06 -> 1 mẫu
+fall-07 -> 6 mẫu
+fall-08 -> 1 mẫu
+fall-09 -> 9 mẫu
+fall-10 -> 5 mẫu
+fall-11 -> 5 mẫu
+fall-12 -> 2 mẫu
+fall-13 -> 1 mẫu
+fall-14 -> 1 mẫu
+fall-15 -> 1 mẫu
+fall-16 -> 1 mẫu
+fall-17 -> 1 mẫu
+fall-18 -> 1 mẫu
+fall-19 -> 1 mẫu
+fall-20 -> 2 mẫu
+fall-21 -> 1 mẫu
+fall-22 -> 1 mẫu
+fall-23 -> 1 mẫu
+fall-24 -> 1 mẫu
+fall-25 -> 1 mẫu
+fall-26 -> 1 mẫu
+fall-27 -> 1 mẫu
+fall-28 -> 1 mẫu
+fall-29 -> 1 mẫu
+fall-30 -> 1 mẫu
+Đã lưu data/raw/urfall.npz: 639 mẫu | binh_thuong=405, gan_giong_bat_thuong=156, te_nga=66, bat_dong_keo_dai=12
+train: 540 mẫu, 56 người/kịch bản | binh_thuong=358, gan_giong_bat_thuong=128, te_nga=45, bat_dong_keo_dai=9
+val: 99 mẫu, 14 người/kịch bản | binh_thuong=47, gan_giong_bat_thuong=28, te_nga=21, bat_dong_keo_dai=3
+=== PRETRAIN
+Mô hình gcn_mamba | train 540 | val 99 | thiết bị cuda
+  epoch   1 | loss 1.3558 | val acc 0.222 | macro-F1 0.089 | 5.7s
+  epoch   2 | loss 1.2478 | val acc 0.535 | macro-F1 0.270 | 4.1s
+  epoch   3 | loss 1.1410 | val acc 0.596 | macro-F1 0.288 | 4.0s
+  epoch   4 | loss 0.9793 | val acc 0.626 | macro-F1 0.314 | 4.1s
+  epoch   5 | loss 0.8395 | val acc 0.646 | macro-F1 0.323 | 4.0s
+  epoch   6 | loss 0.7252 | val acc 0.596 | macro-F1 0.330 | 4.1s
+  epoch   7 | loss 0.5253 | val acc 0.737 | macro-F1 0.415 | 4.0s
+  epoch   8 | loss 0.4533 | val acc 0.657 | macro-F1 0.341 | 4.1s
+  epoch   9 | loss 0.5087 | val acc 0.444 | macro-F1 0.317 | 4.0s
+  epoch  10 | loss 0.5907 | val acc 0.687 | macro-F1 0.368 | 4.0s
+  epoch  11 | loss 0.4148 | val acc 0.747 | macro-F1 0.433 | 4.1s
+  epoch  12 | loss 0.4194 | val acc 0.737 | macro-F1 0.433 | 4.1s
+  epoch  13 | loss 0.3933 | val acc 0.717 | macro-F1 0.404 | 4.1s
+  epoch  14 | loss 0.2106 | val acc 0.758 | macro-F1 0.429 | 4.4s
+  epoch  15 | loss 0.5125 | val acc 0.636 | macro-F1 0.321 | 4.8s
+  epoch  16 | loss 0.2938 | val acc 0.667 | macro-F1 0.366 | 4.7s
+  epoch  17 | loss 0.2668 | val acc 0.747 | macro-F1 0.418 | 4.5s
+  epoch  18 | loss 0.1616 | val acc 0.737 | macro-F1 0.410 | 4.1s
+  epoch  19 | loss 0.0886 | val acc 0.717 | macro-F1 0.417 | 4.0s
+  epoch  20 | loss 0.2591 | val acc 0.758 | macro-F1 0.446 | 4.0s
+  epoch  21 | loss 0.3069 | val acc 0.758 | macro-F1 0.441 | 4.0s
+  epoch  22 | loss 0.1206 | val acc 0.768 | macro-F1 0.539 | 4.0s
+  epoch  23 | loss 0.0559 | val acc 0.747 | macro-F1 0.430 | 4.1s
+  epoch  24 | loss 0.1235 | val acc 0.758 | macro-F1 0.448 | 4.1s
+  epoch  25 | loss 0.1414 | val acc 0.677 | macro-F1 0.380 | 4.0s
+  epoch  26 | loss 0.0804 | val acc 0.768 | macro-F1 0.452 | 4.1s
+  epoch  27 | loss 0.1864 | val acc 0.697 | macro-F1 0.381 | 4.0s
+  epoch  28 | loss 0.0453 | val acc 0.778 | macro-F1 0.451 | 4.4s
+  epoch  29 | loss 0.0541 | val acc 0.818 | macro-F1 0.471 | 4.6s
+  epoch  30 | loss 0.0486 | val acc 0.646 | macro-F1 0.314 | 4.1s
+  epoch  31 | loss 0.0958 | val acc 0.788 | macro-F1 0.469 | 4.1s
+  epoch  32 | loss 0.0431 | val acc 0.768 | macro-F1 0.447 | 4.0s
+  epoch  33 | loss 0.0330 | val acc 0.717 | macro-F1 0.397 | 4.0s
+  epoch  34 | loss 0.0161 | val acc 0.747 | macro-F1 0.448 | 4.0s
+  epoch  35 | loss 0.0178 | val acc 0.778 | macro-F1 0.460 | 4.0s
+  epoch  36 | loss 0.0191 | val acc 0.737 | macro-F1 0.425 | 4.0s
+  epoch  37 | loss 0.0216 | val acc 0.707 | macro-F1 0.391 | 4.0s
+  epoch  38 | loss 0.0085 | val acc 0.747 | macro-F1 0.428 | 4.0s
+  epoch  39 | loss 0.0087 | val acc 0.758 | macro-F1 0.438 | 4.0s
+  epoch  40 | loss 0.0034 | val acc 0.758 | macro-F1 0.438 | 4.0s
+  epoch  41 | loss 0.0053 | val acc 0.707 | macro-F1 0.393 | 4.0s
+  epoch  42 | loss 0.0014 | val acc 0.717 | macro-F1 0.402 | 4.0s
+  epoch  43 | loss 0.0015 | val acc 0.727 | macro-F1 0.411 | 4.0s
+  epoch  44 | loss 0.0055 | val acc 0.737 | macro-F1 0.422 | 4.0s
+  epoch  45 | loss 0.0019 | val acc 0.768 | macro-F1 0.450 | 4.0s
+  epoch  46 | loss 0.0006 | val acc 0.788 | macro-F1 0.463 | 4.1s
+  epoch  47 | loss 0.0008 | val acc 0.788 | macro-F1 0.463 | 4.0s
+  epoch  48 | loss 0.0067 | val acc 0.778 | macro-F1 0.458 | 4.1s
+  epoch  49 | loss 0.0003 | val acc 0.737 | macro-F1 0.422 | 4.1s
+  epoch  50 | loss 0.0009 | val acc 0.727 | macro-F1 0.413 | 4.0s
+  epoch  51 | loss 0.0006 | val acc 0.737 | macro-F1 0.422 | 4.0s
+  epoch  52 | loss 0.0139 | val acc 0.737 | macro-F1 0.422 | 4.0s
+  epoch  53 | loss 0.0008 | val acc 0.758 | macro-F1 0.438 | 4.1s
+  epoch  54 | loss 0.0004 | val acc 0.778 | macro-F1 0.453 | 4.0s
+  epoch  55 | loss 0.0006 | val acc 0.788 | macro-F1 0.463 | 4.1s
+  epoch  56 | loss 0.0042 | val acc 0.778 | macro-F1 0.453 | 4.0s
+  epoch  57 | loss 0.0003 | val acc 0.788 | macro-F1 0.463 | 4.0s
+  epoch  58 | loss 0.0003 | val acc 0.778 | macro-F1 0.453 | 4.1s
+  epoch  59 | loss 0.0003 | val acc 0.768 | macro-F1 0.445 | 4.3s
+  epoch  60 | loss 0.0015 | val acc 0.788 | macro-F1 0.463 | 4.7s
+macro-F1 tốt nhất: 0.539 -> ckpt/pretrain.pt
+ma trận nhầm lẫn (hàng=thật, cột=dự đoán): ['binh_thuong', 'gan_giong_bat_thuong', 'te_nga', 'bat_dong_keo_dai', 'xo_xat']
+[[47  0  0  0  0]
+ [11 12  5  0  0]
+ [ 4  1 16  0  0]
+ [ 2  0  0  1  0]
+ [ 0  0  0  0  0]]
+=== FINETUNE
+Mô hình gcn_mamba | train 80 | val 40 | thiết bị cuda
+nạp pre-train: <All keys matched successfully>
+  epoch   1 | loss 4.0572 | val acc 0.450 | macro-F1 0.328 | 2.4s
+  epoch   2 | loss 3.9308 | val acc 0.400 | macro-F1 0.304 | 1.1s
+  epoch   3 | loss 4.0234 | val acc 0.375 | macro-F1 0.287 | 1.1s
+  epoch   4 | loss 3.7052 | val acc 0.375 | macro-F1 0.287 | 1.0s
+  epoch   5 | loss 3.4683 | val acc 0.325 | macro-F1 0.258 | 0.7s
+  epoch   6 | loss 2.7796 | val acc 0.350 | macro-F1 0.276 | 0.9s
+  epoch   7 | loss 1.2536 | val acc 0.275 | macro-F1 0.217 | 0.8s
+  epoch   8 | loss 0.7615 | val acc 0.250 | macro-F1 0.216 | 0.9s
+  epoch   9 | loss 0.3513 | val acc 0.275 | macro-F1 0.260 | 0.8s
+  epoch  10 | loss 0.1537 | val acc 0.125 | macro-F1 0.141 | 0.8s
+  epoch  11 | loss 0.0609 | val acc 0.150 | macro-F1 0.147 | 0.8s
+  epoch  12 | loss 0.0344 | val acc 0.150 | macro-F1 0.145 | 0.8s
+  epoch  13 | loss 0.0133 | val acc 0.125 | macro-F1 0.133 | 0.8s
+  epoch  14 | loss 0.0067 | val acc 0.150 | macro-F1 0.158 | 0.8s
+  epoch  15 | loss 0.0085 | val acc 0.150 | macro-F1 0.158 | 0.9s
+  epoch  16 | loss 0.0093 | val acc 0.125 | macro-F1 0.141 | 0.8s
+  epoch  17 | loss 0.0070 | val acc 0.125 | macro-F1 0.133 | 0.8s
+  epoch  18 | loss 0.0090 | val acc 0.100 | macro-F1 0.114 | 0.8s
+  epoch  19 | loss 0.0033 | val acc 0.125 | macro-F1 0.133 | 0.8s
+  epoch  20 | loss 0.0031 | val acc 0.150 | macro-F1 0.145 | 0.8s
+  epoch  21 | loss 0.0063 | val acc 0.150 | macro-F1 0.140 | 0.9s
+  epoch  22 | loss 0.0025 | val acc 0.125 | macro-F1 0.121 | 0.8s
+  epoch  23 | loss 0.0035 | val acc 0.125 | macro-F1 0.121 | 0.8s
+  epoch  24 | loss 0.0015 | val acc 0.125 | macro-F1 0.121 | 0.8s
+  epoch  25 | loss 0.0013 | val acc 0.125 | macro-F1 0.121 | 0.8s
+  epoch  26 | loss 0.0010 | val acc 0.100 | macro-F1 0.100 | 0.8s
+  epoch  27 | loss 0.0008 | val acc 0.100 | macro-F1 0.100 | 0.9s
+  epoch  28 | loss 0.0011 | val acc 0.100 | macro-F1 0.100 | 0.8s
+  epoch  29 | loss 0.0009 | val acc 0.100 | macro-F1 0.100 | 0.8s
+  epoch  30 | loss 0.0010 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  31 | loss 0.0009 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  32 | loss 0.0008 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  33 | loss 0.0008 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  34 | loss 0.0007 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  35 | loss 0.0011 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  36 | loss 0.0008 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  37 | loss 0.0011 | val acc 0.100 | macro-F1 0.107 | 0.8s
+  epoch  38 | loss 0.0410 | val acc 0.100 | macro-F1 0.107 | 1.2s
+  epoch  39 | loss 0.0007 | val acc 0.100 | macro-F1 0.107 | 1.4s
+  epoch  40 | loss 0.0012 | val acc 0.125 | macro-F1 0.127 | 1.4s
+macro-F1 tốt nhất: 0.328 -> ckpt/finetune.pt
+ma trận nhầm lẫn (hàng=thật, cột=dự đoán): ['binh_thuong', 'gan_giong_bat_thuong', 'te_nga', 'bat_dong_keo_dai', 'xo_xat']
+[[10  0  0  0  0]
+ [ 5  0  7  0  0]
+ [ 0  7  0  2  0]
+ [ 0  1  0  8  0]
+ [ 0  0  0  0  0]]
+=== EVAL
+
+ckpt/finetune.pt | data/public | n=99 | acc 0.727 | macro-F1 (lớp có mặt) 0.626 | F1 bất thường/bình thường 0.636
+  F1 từng lớp: {'binh_thuong': 0.847, 'gan_giong_bat_thuong': 0.476, 'te_nga': 0.683, 'bat_dong_keo_dai': 0.5}
+[[47  0  0  0  0]
+ [12 10  6  0  0]
+ [ 3  4 14  0  0]
+ [ 2  0  0  1  0]
+ [ 0  0  0  0  0]]
+
+ckpt/finetune.pt | data/school | n=40 | acc 0.450 | macro-F1 (lớp có mặt) 0.411 | F1 bất thường/bình thường 0.571
+  F1 từng lớp: {'binh_thuong': 0.8, 'gan_giong_bat_thuong': 0.0, 'te_nga': 0.0, 'bat_dong_keo_dai': 0.842}
+[[10  0  0  0  0]
+ [ 5  0  7  0  0]
+ [ 0  7  0  2  0]
+ [ 0  1  0  8  0]
+ [ 0  0  0  0  0]]
+
+Hiệu chỉnh XAI: {'f1': np.float64(0.75), 'alpha': 0.8, 'beta': 0.2, 'thr': 0.2} -> ckpt/xai_calibration_real.json
+
+ckpt/pretrain.pt | data/public | n=99 | acc 0.768 | macro-F1 (lớp có mặt) 0.674 | F1 bất thường/bình thường 0.682
+  F1 từng lớp: {'binh_thuong': 0.847, 'gan_giong_bat_thuong': 0.585, 'te_nga': 0.762, 'bat_dong_keo_dai': 0.5}
+[[47  0  0  0  0]
+ [11 12  5  0  0]
+ [ 4  1 16  0  0]
+ [ 2  0  0  1  0]
+ [ 0  0  0  0  0]]
+
+ckpt/pretrain.pt | data/school | n=40 | acc 0.475 | macro-F1 (lớp có mặt) 0.452 | F1 bất thường/bình thường 0.550
+  F1 từng lớp: {'binh_thuong': 0.952, 'gan_giong_bat_thuong': 0.0, 'te_nga': 0.0, 'bat_dong_keo_dai': 0.857}
+[[10  0  0  0  0]
+ [ 1  0 10  1  0]
+ [ 0  7  0  2  0]
+ [ 0  0  0  9  0]
+ [ 0  0  0  0  0]]
+
+ckpt/school.pt | data/public | n=99 | acc 0.242 | macro-F1 (lớp có mặt) 0.161 | F1 bất thường/bình thường 0.380
+  F1 từng lớp: {'binh_thuong': 0.0, 'gan_giong_bat_thuong': 0.314, 'te_nga': 0.33, 'bat_dong_keo_dai': 0.0}
+[[ 0 10 37  0  0]
+ [ 0  8 20  0  0]
+ [ 0  5 16  0  0]
+ [ 0  0  3  0  0]
+ [ 0  0  0  0  0]]
+
+ckpt/school.pt | data/school | n=40 | acc 0.475 | macro-F1 (lớp có mặt) 0.418 | F1 bất thường/bình thường 0.621
+  F1 từng lớp: {'binh_thuong': 0.0, 'gan_giong_bat_thuong': 0.488, 'te_nga': 0.308, 'bat_dong_keo_dai': 0.875}
+[[ 0 10  0  0  0]
+ [ 0 10  2  0  0]
+ [ 0  7  2  0  0]
+ [ 0  2  0  7  0]
+ [ 0  0  0  0  0]]
+CHUOI_XONG

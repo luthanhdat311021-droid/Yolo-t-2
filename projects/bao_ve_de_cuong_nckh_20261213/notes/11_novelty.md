@@ -1,0 +1,1 @@
+So với phương pháp thủ công và học sâu trên RGB, hướng đề xuất kỳ vọng cân bằng tốt hơn giữa độ chính xác, chi phí, khả năng giải thích và quyền riêng tư; đây là đánh giá định tính và sẽ được kiểm chứng. Đóng góp dự kiến gồm mô hình Skeleton GCN cùng Mamba, quy trình ba tầng, cơ chế giải thích bằng đặc trưng vật lý và thiết kế bảo vệ riêng tư.
